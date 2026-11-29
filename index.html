@@ -4,12 +4,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jane Patrick : découvrez nos guides pratiques, modèles de CV et lettres de motivation pour réussir votre parcours professionnel.">
-<title>Jane Patrick | Nos formations et ressources</title>
+<meta name="description" content="Jane Patrick : conseils et ressources pour réussir son parcours professionnel.">
+<title>Jane Patrick | Votre réussite, notre priorité</title>
 
 <style>
 * {
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
@@ -19,37 +20,119 @@ body {
     color: #20283a;
 }
 
-header {
+/* BIENVENUE */
+.welcome {
     background: linear-gradient(135deg, #102b50, #1765a8);
     color: white;
     text-align: center;
     padding: 48px 20px;
 }
 
-header h1 {
+.welcome h1 {
     font-size: 32px;
-    margin: 0 0 12px;
+    margin: 0 0 15px;
 }
 
-header p {
+.welcome p {
     line-height: 1.7;
-    max-width: 600px;
+    max-width: 650px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #172f52;
+    padding: 22px 12px;
+    text-align: center;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 3px;
+}
+
+nav a:hover {
+    color: #f6bd4b;
+}
+
+/* BANDEAU JAUNE */
+.hero {
+    background: #f5bd4b;
+    text-align: center;
+    padding: 65px 22px 75px;
+}
+
+.hero h2 {
+    color: #17365c;
+    font-size: 34px;
+    line-height: 1.35;
+    max-width: 700px;
+    margin: 0 auto 22px;
+}
+
+.hero h3 {
+    color: #17365c;
+    font-size: 22px;
+    margin: 0 auto 22px;
+}
+
+.hero p {
+    color: #26364a;
+    font-size: 19px;
+    line-height: 1.7;
+    max-width: 650px;
     margin: auto;
 }
 
+.hero-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 17px 28px;
+    border-radius: 10px;
+    background: #147b4b;
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.hero-button:hover {
+    background: #0b6139;
+}
+
+/* PRODUITS */
 .container {
     max-width: 1050px;
-    margin: 35px auto;
-    padding: 0 16px;
+    margin: 0 auto;
+    padding: 45px 16px;
 }
 
 .intro {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
 }
 
 .intro h2 {
-    color: #153d68;
+    color: #17365c;
+    font-size: 29px;
+}
+
+.intro p {
+    color: #626d7d;
+    line-height: 1.7;
+    font-size: 17px;
 }
 
 .products {
@@ -72,10 +155,10 @@ header p {
 
 .product-image {
     width: 100%;
-    height: 220px;
+    height: 230px;
     object-fit: contain;
     display: block;
-    background: #ffffff;
+    background: white;
     padding: 10px;
 }
 
@@ -117,12 +200,21 @@ header p {
     background: #0b513b;
 }
 
+/* BOUTIQUE */
 .shop {
     text-align: center;
     background: #e7effa;
     padding: 30px 18px;
     border-radius: 15px;
     margin-top: 35px;
+}
+
+.shop h2 {
+    color: #17365c;
+}
+
+.shop p {
+    line-height: 1.7;
 }
 
 .shop a {
@@ -136,6 +228,61 @@ header p {
     font-weight: bold;
 }
 
+/* CONSEILS */
+.advice {
+    margin-top: 35px;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px #152c4812;
+}
+
+.advice h2 {
+    color: #17365c;
+    text-align: center;
+    font-size: 27px;
+}
+
+.advice-intro {
+    text-align: center;
+    color: #626d7d;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.advice-item {
+    padding: 16px 0;
+    border-bottom: 1px solid #e5e9f0;
+}
+
+.advice-item:last-child {
+    border-bottom: none;
+}
+
+.advice-item h3 {
+    color: #1765a8;
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.advice-item p {
+    color: #626d7d;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.advice-end {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #fff4d8;
+    color: #17365c;
+    text-align: center;
+    line-height: 1.7;
+    font-weight: bold;
+}
+
+/* CONTACT */
 footer {
     margin-top: 35px;
     background: #102b50;
@@ -153,12 +300,56 @@ footer a {
 footer p {
     line-height: 1.8;
 }
+
+/* TELEPHONES */
+@media (max-width: 600px) {
+    .welcome {
+        padding: 42px 18px;
+    }
+
+    .welcome h1 {
+        font-size: 30px;
+    }
+
+    .nav-links {
+        gap: 13px 20px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    .hero {
+        padding: 55px 20px 65px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .advice {
+        padding: 28px 18px;
+    }
+}
 </style>
 </head>
 
 <body>
 
-<header>
+<!-- 1. BIENVENUE -->
+<header class="welcome">
     <h1>Bienvenue chez Jane Patrick</h1>
     <p>
         Découvrez nos ressources pratiques pour développer vos compétences,
@@ -167,109 +358,201 @@ footer p {
     </p>
 </header>
 
-<main class="container">
+<!-- 2. BARRE DE NAVIGATION -->
+<nav>
+    <div class="nav-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#produits">Nos produits</a>
+        <a href="#conseils">Conseils</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
 
-<div class="intro">
-    <h2>Découvrez nos produits</h2>
+<!-- 3. BANDEAU D'ACCUEIL -->
+<section class="hero" id="accueil">
+    <h2>Et si votre avenir professionnel commençait aujourd'hui ?</h2>
+
+    <h3>Chaque compétence peut ouvrir une nouvelle porte.</h3>
+
     <p>
-        Choisissez le produit qui correspond à vos besoins
-        et accédez directement à sa page d'achat.
+        Découvrez des conseils pour mieux vous préparer,
+        développer vos compétences et avancer avec confiance
+        vers vos ambitions professionnelles.
     </p>
-</div>
 
-<section class="products">
-
-<!-- PRODUIT 1 : CV -->
-<article class="product">
-    <img class="product-image"
-         src="https://i.postimg.cc/J4D1rkMd/file-000000000f90820ea061c848b950dcef.png"
-         alt="Guide Réussir son CV">
-    <div class="details">
-        <h3>Réussir son CV</h3>
-        <p>Un guide pratique pour apprendre à préparer et présenter un CV professionnel et convaincant.</p>
-        <div class="price">1 800 FCFA</div>
-        <a class="buy" href="https://ofnowbjg.mychariow.co/prd_037rnimt" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
-    </div>
-</article>
-
-<!-- PRODUIT 2 : PACK DE 10 CV -->
-<article class="product">
-    <img class="product-image"
-         src="https://i.postimg.cc/zDLBBMkX/file-000000009d4c820ea1febc363fb08d58.png"
-         alt="Pack de 10 modèles de CV">
-    <div class="details">
-        <h3>Pack de 10 CV</h3>
-        <p>Découvre 10 modèles de CV pour t'aider à préparer tes candidatures professionnelles.</p>
-        <div class="price">2 100 FCFA</div>
-        <a class="buy" href="https://ofnowbjg.mychariow.co/prd_3jsk4l09" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
-    </div>
-</article>
-
-<!-- PRODUIT 3 : BUSINESS -->
-<article class="product">
-    <img class="product-image"
-         src="https://i.postimg.cc/GtzsbsR3/file-00000000fbb4820e946e9b75161fdf52.png"
-         alt="Guide pour lancer un business avec un petit budget">
-    <div class="details">
-        <h3>Comment lancer un business avec un petit budget</h3>
-        <p>Découvre des pistes et des conseils pratiques pour commencer une activité avec des moyens limités.</p>
-        <div class="price">1 600 FCFA</div>
-        <a class="buy" href="https://ofnowbjg.mychariow.co/prd_wf9tdqgo" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
-    </div>
-</article>
-
-<!-- PRODUIT 4 : GUIDE LETTRE -->
-<article class="product">
-    <img class="product-image"
-         src="https://i.postimg.cc/C1gN1D3K/file-000000002190824381e6b70f705fd3b0.png"
-         alt="Guide Réussir sa lettre de motivation">
-    <div class="details">
-        <h3>Réussir sa lettre de motivation</h3>
-        <p>Un guide pratique pour apprendre à rédiger une lettre de motivation professionnelle et convaincante.</p>
-        <div class="price">1 600 FCFA</div>
-        <a class="buy" href="https://ofnowbjg.mychariow.co/prd_um83ifdy" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
-    </div>
-</article>
-
-<!-- PRODUIT 5 : PACK DE 10 LETTRES -->
-<article class="product">
-    <img class="product-image"
-         src="https://i.postimg.cc/WzMcZM3Q/file-000000002b248243ac1abb9d2b8bb0ae.png"
-         alt="Pack de 10 lettres de motivation déjà rédigées">
-    <div class="details">
-        <h3>Pack de 10 lettres de motivation</h3>
-        <p>10 modèles de lettres de motivation déjà rédigés, prêts à être personnalisés selon tes besoins.</p>
-        <div class="price">2 100 FCFA</div>
-        <a class="buy" href="https://ofnowbjg.mychariow.co/prd_oxfz505d" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
-    </div>
-</article>
-
-<!-- PRODUIT 6 : ENTRETIEN -->
-<article class="product">
-    <img class="product-image"
-         src="https://i.postimg.cc/NjCS5NDL/file-00000000af0c824390fcf192e1de1965.png"
-         alt="Guide Réussir son entretien d'embauche">
-    <div class="details">
-        <h3>Réussir son entretien d'embauche</h3>
-        <p>Prépare-toi efficacement à ton entretien grâce à des conseils pratiques et des exemples de réponses.</p>
-        <div class="price">1 600 FCFA</div>
-        <a class="buy" href="https://ofnowbjg.mychariow.co/prd_mscpazm5" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
-    </div>
-</article>
-
+    <a href="#conseils" class="hero-button">
+        Explorer mon avenir
+    </a>
 </section>
 
-<section class="shop">
-    <h2>Découvrez toute notre boutique</h2>
-    <p>Retrouvez tous nos produits et nos nouvelles offres sur notre boutique officielle.</p>
-    <a href="https://ofnowbjg.mychariow.co" target="_blank" rel="noopener noreferrer">VISITER LA BOUTIQUE</a>
-</section>
+<!-- 4. NOS PRODUITS -->
+<main class="container" id="produits">
+
+    <div class="intro">
+        <h2>Nos produits numériques</h2>
+        <p>
+            Des ressources pratiques pour préparer vos candidatures,
+            développer vos compétences et améliorer votre parcours professionnel.
+        </p>
+    </div>
+
+    <section class="products">
+
+        <article class="product">
+            <img class="product-image"
+                src="https://i.postimg.cc/J4D1rkMd/file-000000000f90820ea061c848b950dcef.png"
+                alt="Guide Réussir son CV">
+            <div class="details">
+                <h3>Réussir son CV</h3>
+                <p>Un guide pratique pour apprendre à préparer et présenter un CV professionnel et convaincant.</p>
+                <div class="price">1 800 FCFA</div>
+                <a class="buy" href="https://ofnowbjg.mychariow.co/prd_037rnimt" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
+            </div>
+        </article>
+
+        <article class="product">
+            <img class="product-image"
+                src="https://i.postimg.cc/zDLBBMkX/file-000000009d4c820ea1febc363fb08d58.png"
+                alt="Pack de 10 CV">
+            <div class="details">
+                <h3>Pack de 10 CV</h3>
+                <p>Découvre 10 modèles de CV pour t'aider à préparer tes candidatures professionnelles.</p>
+                <div class="price">2 100 FCFA</div>
+                <a class="buy" href="https://ofnowbjg.mychariow.co/prd_3jsk4l09" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
+            </div>
+        </article>
+
+        <article class="product">
+            <img class="product-image"
+                src="https://i.postimg.cc/GtzsbsR3/file-00000000fbb4820e946e9b75161fdf52.png"
+                alt="Lancer un business avec un petit budget">
+            <div class="details">
+                <h3>Comment lancer un business avec un petit budget</h3>
+                <p>Découvre des pistes et des conseils pratiques pour commencer une activité avec des moyens limités.</p>
+                <div class="price">1 600 FCFA</div>
+                <a class="buy" href="https://ofnowbjg.mychariow.co/prd_wf9tdqgo" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
+            </div>
+        </article>
+
+        <article class="product">
+            <img class="product-image"
+                src="https://i.postimg.cc/C1gN1D3K/file-000000002190824381e6b70f705fd3b0.png"
+                alt="Réussir sa lettre de motivation">
+            <div class="details">
+                <h3>Réussir sa lettre de motivation</h3>
+                <p>Un guide pratique pour apprendre à rédiger une lettre de motivation professionnelle et convaincante.</p>
+                <div class="price">1 600 FCFA</div>
+                <a class="buy" href="https://ofnowbjg.mychariow.co/prd_um83ifdy" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
+            </div>
+        </article>
+
+        <article class="product">
+            <img class="product-image"
+                src="https://i.postimg.cc/WzMcZM3Q/file-000000002b248243ac1abb9d2b8bb0ae.png"
+                alt="Pack de 10 lettres de motivation">
+            <div class="details">
+                <h3>Pack de 10 lettres de motivation</h3>
+                <p>10 modèles de lettres de motivation déjà rédigés, prêts à être personnalisés selon tes besoins.</p>
+                <div class="price">2 100 FCFA</div>
+                <a class="buy" href="https://ofnowbjg.mychariow.co/prd_oxfz505d" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
+            </div>
+        </article>
+
+        <article class="product">
+            <img class="product-image"
+                src="https://i.postimg.cc/NjCS5NDL/file-00000000af0c824390fcf192e1de1965.png"
+                alt="Réussir son entretien d'embauche">
+            <div class="details">
+                <h3>Réussir son entretien d'embauche</h3>
+                <p>Prépare-toi efficacement à ton entretien grâce à des conseils pratiques et des exemples de réponses.</p>
+                <div class="price">1 600 FCFA</div>
+                <a class="buy" href="https://ofnowbjg.mychariow.co/prd_mscpazm5" target="_blank" rel="noopener noreferrer">ACHETER MAINTENANT</a>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- BOUTIQUE OFFICIELLE -->
+    <section class="shop">
+        <h2>Découvrez toute notre boutique</h2>
+        <p>
+            Retrouvez tous nos produits et nos offres
+            directement sur notre boutique officielle.
+        </p>
+        <a href="https://ofnowbjg.mychariow.co" target="_blank" rel="noopener noreferrer">
+            VISITER LA BOUTIQUE
+        </a>
+    </section>
+
+    <!-- 5. CONSEIL GRATUIT -->
+    <section class="advice" id="conseils">
+
+        <h2>Conseil du jour : 5 astuces pour mieux réussir sa recherche d'emploi</h2>
+
+        <p class="advice-intro">
+            Trouver un emploi demande de la préparation, de la patience
+            et une bonne organisation. Voici cinq conseils pour avancer
+            plus efficacement dans vos recherches.
+        </p>
+
+        <div class="advice-item">
+            <h3>1. Préparez un CV clair et professionnel</h3>
+            <p>
+                Présentez vos compétences, vos formations et vos expériences
+                de manière simple. Veillez à ce que les informations soient
+                bien organisées et faciles à lire.
+            </p>
+        </div>
+
+        <div class="advice-item">
+            <h3>2. Personnalisez chaque candidature</h3>
+            <p>
+                Évitez d'envoyer exactement le même dossier partout.
+                Adaptez votre lettre de motivation au poste et à l'entreprise
+                auxquels vous souhaitez postuler.
+            </p>
+        </div>
+
+        <div class="advice-item">
+            <h3>3. Renseignez-vous sur l'entreprise</h3>
+            <p>
+                Avant de postuler ou de vous présenter à un entretien,
+                prenez le temps de comprendre les activités de l'entreprise
+                et le poste proposé.
+            </p>
+        </div>
+
+        <div class="advice-item">
+            <h3>4. Préparez vos entretiens</h3>
+            <p>
+                Entraînez-vous à présenter votre parcours, vos compétences
+                et vos motivations. Préparez également quelques questions
+                pertinentes à poser au recruteur.
+            </p>
+        </div>
+
+        <div class="advice-item">
+            <h3>5. Restez organisé et persévérant</h3>
+            <p>
+                Notez les entreprises contactées, les dates de candidature
+                et les réponses reçues. Continuez à améliorer vos compétences
+                et à rechercher de nouvelles opportunités.
+            </p>
+        </div>
+
+        <div class="advice-end">
+            Votre parcours professionnel se construit étape par étape.
+            Préparez-vous, restez motivé et donnez le meilleur de vous-même !
+        </div>
+
+    </section>
 
 </main>
 
-<footer>
-    <h2>Besoin d'aide ?</h2>
-    <p>Notre service client est disponible pour vous accompagner.</p>
+<!-- 6. CONTACT -->
+<footer id="contact">
+    <h2>Nous contacter</h2>
+    <p>Une question ou besoin d'assistance ? Notre équipe est disponible pour vous accompagner.</p>
     <p>Contact WhatsApp :</p>
     <a href="https://wa.me/237658602497">+237 658 602 497</a>
     <p>© 2026 Jane Patrick - Tous droits réservés.</p>
